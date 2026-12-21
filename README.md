@@ -46,7 +46,7 @@ New days are added as the challenge runs.
 
 | Day | Topic | Takeaway | Notes | LinkedIn Post |
 | --- | --- | --- | --- | --- |
-| 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [day 01](daily/day-01/README.md) | To be added |
+| 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [day 01](daily/day-01/README.md) | [Day 1 Linkedin post](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-01-activity-7540797383480156160-IOMv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 
 ---
 
