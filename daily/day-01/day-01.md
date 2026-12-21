@@ -40,8 +40,6 @@ A **chatbot** lets people ask questions or request tasks in text, without carryi
 
 ## AI, ML, DL and Gen AI
 
-![My drawing of the AI, ML, DL and Gen AI circles](day01-circles.jpg)
-
 Each one sits inside the next: **Gen AI → DL → ML → AI**. The agent sits on top of them.
 
 | Field | What it is | On my paper | More examples |
