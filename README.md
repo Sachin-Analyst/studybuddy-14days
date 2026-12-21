@@ -46,7 +46,7 @@ New days are added as the challenge runs.
 
 | Day | Topic | Takeaway | Notes | LinkedIn Post |
 | --- | --- | --- | --- | --- |
-| 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [Day 01](daily/day-01/README.md) | To be added |
+| 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [day 01](daily/day-01/README.md) | To be added |
 
 ---
 
