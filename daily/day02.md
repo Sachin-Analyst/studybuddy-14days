@@ -22,7 +22,7 @@
 
 Set up a Python project, make my first call to a large language model (LLM) from code, and see how the system message and temperature change the reply.
 
-To repeat the steps, see the [follow-along guide](follow-along.md).
+To repeat the steps, see the [follow-along guide](day02-follow-along.md).
 
 ---
 
