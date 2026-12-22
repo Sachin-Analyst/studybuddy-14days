@@ -106,18 +106,6 @@ I asked one question every time: **"Explain what an LLM is in 3 short lines."**
 | 1 | Brought in a coach, bowler and fielder, with longer lines |
 
 This was one run at each setting, so it is an observation, not a rule.
-
----
-
-## What Did Not Work
-
-| Problem | What I did |
-| --- | --- |
-| The starter code's model, `llama-3.3-70b-versatile`, was shut down for free accounts on 16 August 2026 | Changed it to `openai/gpt-oss-120b` ([Groq changelog](https://console.groq.com/docs/changelog)) |
-| `pip install` failed with `metadata-generation-failed` | Updated pip and ran the install again, which worked |
-| `ModuleNotFoundError: No module named 'studybuddy'` | Checked the folder name and location, then ran the test again, which worked |
-| `.env.example` and `requirements.txt` were empty on GitHub | Saved both files, then committed and pushed again |
-
 ---
 
 ## Takeaway
