@@ -47,7 +47,7 @@ New days are added as the challenge runs.
 | Day | Topic | Takeaway | Notes | LinkedIn Post |
 | --- | --- | --- | --- | --- |
 | 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [day 01](daily/day-01/README.md) | [Day 1 Linkedin post](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-01-activity-7540797383480156160-IOMv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
-| 2 | My first LLM call | The system message changes how the model answers. | [day 02](daily/day02.md) | [Day 2 Linkedin post](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-02-activity-7541189965779734528-r5og?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
+| 2 | My first LLM call | The system message changes how the model answers. | [day 02](daily/day-02/day02.md) | [Day 2 Linkedin post](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-02-activity-7541189965779734528-r5og?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 
 ---
 
