@@ -49,6 +49,7 @@ New days are added as the challenge runs.
 | 1 | What is an AI agent? | A chatbot answers. An AI agent gets it done. | [day 01](daily/day-01/README.md) | [Day 1](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-01-activity-7540797383480156160-IOMv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 | 2 | My first LLM call | The system message changes how the model answers. | [day 02](daily/day-02/day02.md) | [Day 2](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-02-activity-7541189965779734528-r5og?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 | 3 | One test, three models | The best model depends on what you need: speed, quality or privacy. | [day 03](daily/day-03/day03.md) | [Day 3](https://lnkd.in/p/giA2VuhH) |
+| 4 | My first chain | A chain breaks one big task into small steps, and I decide the order. | [day 04](daily/day-04/day04.md) | [Day 4] |
 
 ---
 
